@@ -1,0 +1,17 @@
+#alerta-erro{
+	background-color: rgb(255, 186, 186);
+	color: rgb(110, 7, 7);
+}
+#alerta-acerto{
+	background-color: rgb(154, 224, 172);
+	color: rgb(12, 71, 4);
+}
+#logo-pagina{
+	color: white;
+}
+#tabela-form-reserva{
+	width: 100%;
+}
+#btn-tabela{
+text-align: right;
+}
